@@ -61,5 +61,3 @@ If you like an album so much that you would hate to accidentally delete it, you 
 
 ![image](https://github.com/user-attachments/assets/d0586e2c-5c0d-4d31-865d-5ff16fb96c0b)
 ![image](https://github.com/user-attachments/assets/ae793fe2-2f99-4558-9c17-63585d89f6ec)
-
-No mistakes will be made here.
