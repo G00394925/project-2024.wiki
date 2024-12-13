@@ -9,7 +9,7 @@ You can choose to navigate using the items on the Navigation bar...or you may cl
 Click the link highlighted above if you wish to add a new album to your collection. Upon clicking this link you will be met with this page:
 
 ![image](https://github.com/user-attachments/assets/82fc7efd-30eb-4220-b424-49b2ef433d37)
-Here you can fill out the details of the album you wish to add. As you can see, you can choose the album title, year it was made, the artist as well as a URL of the image for the cover art.
+Here you can fill out the details of the album you wish to add. As you can see, you can choose the album title, the year it was released, the artist as well as a URL of the image for the cover art.
 
 Once you're finished adding the details, just click Add Album to add it to the collection
 
